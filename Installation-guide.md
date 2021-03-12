@@ -20,11 +20,11 @@ This page covers all information on getting the plugin up and working in your Mi
 2. WorldEdit (or any of its forks) that supports your server version.
 
 # Installation
-1. Download OllozSays from Spigot
-2. Download WorldEdit or any of its forks:
+1. Drag and drop WorldEdit or any of its forks in your `plugins` folder:
    - [WorldEdit](https://dev.bukkit.org/projects/worldedit)
    - [FastAsyncWorldEdit](https://intellectualsites.github.io/download/fawe.html)
    - [AsyncWorldEdit](https://www.spigotmc.org/resources/asyncworldedit.327/)
+2. Drag and drop OllozSays from Spigot in your `plugins` folder
 3. Restart your server
 
 # Note
