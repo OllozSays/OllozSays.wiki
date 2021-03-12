@@ -15,7 +15,8 @@ The arena consists of many important parts that are used in tasks and missions.
 ## Preparing your arena
 1. Prepare the map / building you want to use for your arena
    * Generally, it is recommended to use circle-like shapes. These will often leverage the plugin's random-circle distribution and offer overall better gameplay.
-  ![A circled arena of 10 blocks radius](https://i.imgur.com/VwgEOv8.png)
+
+![A circled arena of 10 blocks radius](https://i.imgur.com/VwgEOv8.png)
 
 2. **Mark the arena center!** This is important as it will be used for many missions and tasks.
 
