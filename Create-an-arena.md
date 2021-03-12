@@ -1,6 +1,6 @@
 This page covers all information on creating and setting up an arena.
 
-If you're in a hurry, or simply too lazy to read the whole thing, jump down for the summary.
+If you're in a hurry, or simply too lazy to read the whole thing, [jump down for the summary](https://github.com/OllozSays/OllozSays/wiki/Create-an-arena#summary).
 
 ## Understanding arena parts
 The arena consists of many important parts that are used in tasks and missions.
