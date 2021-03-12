@@ -70,7 +70,7 @@ You can also do additional setup if needed:
 - **Set a lobby**: Go to the lobby and run **/ollozsays arena lobby \<arena key>**.
 - **Create a join sign**: Place a sign and write the following:
 > [ollozsays]
-> \<arena key>
+> <br>\<arena key>
 
 ## Summary
 
@@ -84,5 +84,5 @@ You can also do additional setup if needed:
  8. **(Optional)** Set the lobby with `/ollozsays arena lobby <arenea key>`
  9. **(Optional)** Create a sign with the following lines:
  > [ollozsays]
- > \<arena key>
+ > <br>\<arena key>
  
