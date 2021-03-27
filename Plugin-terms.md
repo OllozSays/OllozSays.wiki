@@ -41,3 +41,10 @@ See [Create an arena - Setting up arena - Set the arena blocks](https://github.c
 ## Arena center
 
 This is a position (the center) in an arena in which tasks will revolve around. For example, the `Attack the enderman holding X` task will spawn an amount of endermen around the center within a specific radius.
+
+## Musical chairs mode
+
+Musical chairs mode refers to the count of elements available in the task. When enabled (in certain tasks), the elements spawned will be less than the player count by 1.
+
+**Example**:
+Musical chairs mode is enabled in the `Get Into Minecart` task. There are 5 players in the arena. The amount of minecarts spawned will be 4.
