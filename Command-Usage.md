@@ -1,4 +1,5 @@
 
+
 # Command Usage
 This page will cover information on using commands, with examples and extra details wherever needed.
 
@@ -11,36 +12,36 @@ Main plugin command: **/ollozsays**
 - `[-parameter]` means the parameter is an optional switch. For example, `[-dm]` means you can optionally add `-dm` to your command (in which the switch has certain behavior), or simply not to.
 ---
 **User commands**:
-- `/ollozsays join [arena]`
-- `/ollozsays leave`
-- `/ollozsays forcestart` *not by default*
+- [`/ollozsays join [arena]`](#ollozsays-join-arena)
+- [`/ollozsays leave`](#ollozsays-leave)
+- [`/ollozsays forcestart`](#ollozsays-forcestart) *not by default*
 
 **Arena commands**:
-- `/ollozsays arena create <arena key> <arena display name> [-dm]`
-- `/ollozsays arena delete <arena>`
-- `/ollozsays arena regenerate <arena>`
-- `/ollozsays arena center <arena>`
-- `/ollozsays arena spectatingpoint <arena>`
-- `/ollozsays arena parkourspawnpoint <arena>`
-- `/ollozsays arena parkourfinish <arena>`
-- `/ollozsays arena settings <arena>`
-- `/ollozsays arena spawnpoint <arena> <index>`
+- [`/ollozsays arena create <arena key> <arena display name> [-dm]`](#ollozsays-arena-create-arena-key-arena-display-name--dm)
+- [`/ollozsays arena delete <arena>`](#ollozsays-arena-delete-arena)
+- [`/ollozsays arena regenerate <arena>`](#ollozsays-arena-regenerate-arena)
+- [`/ollozsays arena center <arena>`](#ollozsays-arena-center-arena)
+- [`/ollozsays arena spectatingpoint <arena>`](#ollozsays-arena-spectatingpoint-arena)
+- [`/ollozsays arena parkourspawnpoint <arena>`](#ollozsays-arena-parkourspawnpoint-arena)
+- [`/ollozsays arena parkourfinish <arena>`](#ollozsays-arena-parkourfinish-arena)
+- [`/ollozsays arena settings <arena>`](#ollozsays-arena-settings-arena)
+- [`/ollozsays arena spawnpoint <arena> <index>`](#ollozsays-arena-spawnpoint-arena-index)
 
 **More arena commands**:
-- `/ollozsays editbuilding <arena>`
-- `/ollozsays whydisabled <arena>`
-- `/ollozsays blocks <arena>`
-- `/ollozsays listarenas`
+- [`/ollozsays editbuilding <arena>`](#ollozsays-editbuilding-arena)
+- [`/ollozsays whydisabled <arena>`](#ollozsays-whydisabled-arena)
+- [`/ollozsays blocks <arena>`](#ollozsays-blocks-arena)
+- [`/ollozsays listarenas`](#ollozsays-listarenas)
 
 **Tasks commands**:
-- `/ollozsays tasks list <arena>`
-- `/ollozsays tasks add <arena> <task>`
-- `/ollozsays tasks remove <arena> <task>`
-- `/ollozsays testparkour <arena>`
+- [`/ollozsays tasks add <arena> <task>`](#ollozsays-tasks-add-arena-task)
+- [`/ollozsays tasks remove <arena> <task>`](#ollozsays-tasks-remove-arena-task)
+- [`/ollozsays tasks list <arena>`](#ollozsays-tasks-list-arena)
+- [`/ollozsays testparkour <arena>`](#ollozsays-testparkour-arena-parkour)
 
 **Admin commands**:
-- `/ollozsays reload`
-- `/ollozsays debugplayer <player>`
+- [`/ollozsays reload`](#ollozsays-reload)
+- [`/ollozsays debugplayer <player>`](#ollozsays-debugplayer-player-)
 
 ## User commands
 ### `/ollozsays join [arena]`
@@ -49,6 +50,7 @@ Main plugin command: **/ollozsays**
 **Arguments**:
 - `[arena]`: The arena to join. If not specified, they will be sent to the most filled arena that still accepts players.
 
+<br>[↑ Back to top](#overview)
 
 ----------
 
@@ -56,7 +58,7 @@ Main plugin command: **/ollozsays**
 ### `/ollozsays leave`
 **Permission**: ollozsays.commands.leave<br>
 **Description**: Leave your current arena
-
+<br>[↑ Back to top](#overview)
 
 ----------
 
@@ -64,7 +66,7 @@ Main plugin command: **/ollozsays**
 ### `/ollozsays forcestart`
 **Permission**: ollozsays.commands.forcestart<br>
 **Description**: Bypass the arena countdown and instantly start the arena. *This will not start the arena if, for example, it does not have enough players.*
-
+<br>[↑ Back to top](#overview)
 
 ----------
 
@@ -82,6 +84,7 @@ Main plugin command: **/ollozsays**
 - `/ollozsays arena create zoo The Zoo`
 - `/ollozsays arena create citadel The Great Citadel -dm`
 
+<br>[↑ Back to top](#overview)
 
 ----------
 ### `/ollozsays arena delete <arena>`
@@ -90,12 +93,16 @@ Main plugin command: **/ollozsays**
 **Arguments**:
 - `<arena>`: The key of the arena to delete
 
+<br>[↑ Back to top](#overview)
+
 ----------
 ### `/ollozsays arena regenerate <arena>`
 **Permission**: ollozsays.commands.arena<br>
 **Description**: Regenerate an arena<br>
 **Arguments**:
 - `<arena>`: The key of the arena to regenerate
+
+<br>[↑ Back to top](#overview)
 
 ----------
 ### `/ollozsays arena center <arena>`
@@ -104,12 +111,16 @@ Main plugin command: **/ollozsays**
 **Arguments**:
 - `<arena>`: The key of the arena to set for
 
+<br>[↑ Back to top](#overview)
+
 ----------
 ### `/ollozsays arena spectatingpoint <arena>`
 **Permission**: ollozsays.commands.arena<br>
 **Description**: Sets the spectating spawn-point of an arena to your location<br>
 **Arguments**:
 - `<arena>`: The key of the arena to set for
+
+<br>[↑ Back to top](#overview)
 
 ----------
 ### `/ollozsays arena parkourspawnpoint <arena>`
@@ -118,6 +129,8 @@ Main plugin command: **/ollozsays**
 **Arguments**:
 - `<arena>`: The key of the arena to set for
 
+<br>[↑ Back to top](#overview)
+
 ----------
 ### `/ollozsays arena parkourfinish <arena>`
 **Permission**: ollozsays.commands.arena<br>
@@ -125,12 +138,16 @@ Main plugin command: **/ollozsays**
 **Arguments**:
 - `<arena>`: The key of the arena to set for
 
+<br>[↑ Back to top](#overview)
+
 ----------
 ### `/ollozsays arena settings <arena>`
 **Permission**: ollozsays.commands.arena<br>
 **Description**: Displays the settings GUI for an arena, which allows for further customizing<br>
 **Arguments**:
 - `<arena>`: The key of the arena to set for
+
+<br>[↑ Back to top](#overview)
 
 ----------
 ### `/ollozsays arena spawnpoint <arena> <index>`
@@ -140,6 +157,8 @@ Main plugin command: **/ollozsays**
 - `<arena>`: The key of the arena to set for
 - `<index>`: The index of the player. Note that you can use `all` to set the spawn-point of *all* players to your location.
 
+<br>[↑ Back to top](#overview)
+
 ## More arena commands
 
 ### `/ollozsays editbuilding <arena>`
@@ -148,12 +167,16 @@ Main plugin command: **/ollozsays**
 **Arguments**:
 - `<arena>`: The key of the arena to edit for
 
+<br>[↑ Back to top](#overview)
+
 ----------
 ### `/ollozsays whydisabled <arena>`
 **Permission**: ollozsays.commands.whydisabled<br>
 **Description**: Get a summary of what needs to be setup in order for the arena to work.<br>
 **Arguments**:
 - `<arena>`: The key of the arena to check for
+
+<br>[↑ Back to top](#overview)
 
 ----------
 ### `/ollozsays blocks <arena>`
@@ -162,10 +185,14 @@ Main plugin command: **/ollozsays**
 **Arguments**:
 - `<arena>`: The key of the arena to set for
 
+<br>[↑ Back to top](#overview)
+
 ----------
 ### `/ollozsays listarenas`
 **Permission**: ollozsays.commands.listarenas<br>
 **Description**: Lists all arenas, with clickable chat messages to take actions on<br>
+
+<br>[↑ Back to top](#overview)
 
 ## Tasks commands
 
@@ -176,6 +203,8 @@ Main plugin command: **/ollozsays**
 - `<arena>`: The key of the arena to add for
 - `<task>`: The name of the task to add. You can use tab-completions for help in using the appropriate task name.
 
+<br>[↑ Back to top](#overview)
+
 ---
 ### `/ollozsays tasks remove <arena> <task>`
 **Permission**: ollozsays.commands.tasks<br>
@@ -184,12 +213,16 @@ Main plugin command: **/ollozsays**
 - `<arena>`: The key of the arena to remove from
 - `<task>`: The name of the task to remove. You can use tab-completions for help in using the appropriate task name.
 
+<br>[↑ Back to top](#overview)
+
 ---
 ### `/ollozsays tasks list <arena>`
 **Permission**: ollozsays.commands.tasks<br>
 **Description**: Lists all tasks in an arena. This can be helpful in order to effectively add a large number of tasks easily.<br>
 **Arguments**:
 - `<arena>`: The key of the arena to list tasks for
+
+<br>[↑ Back to top](#overview)
 
 ---
 ### `/ollozsays testparkour <arena> [parkour]`
@@ -199,10 +232,14 @@ Main plugin command: **/ollozsays**
 - `<arena>`: The key of the arena to paste for
 - `[parkour]`: The parkour task to paste. Leave empty to use the first available.
 
+<br>[↑ Back to top](#overview)
+
 ## Admin commands
 ### `/ollozsays reload`
 **Permission**: ollozsays.commands.reload<br>
 **Description**: Reloads all configuration files and updates settings<br>
+
+<br>[↑ Back to top](#overview)
 
 ---
 ### `/ollozsays debugplayer <player> `
@@ -210,3 +247,5 @@ Main plugin command: **/ollozsays**
 **Description**: Prints out some helpful information about a specific player, like the arena they are in, and whether are they spectating or not, etc.<br>
 **Arguments**:
 - `<player>`: The player to print information for
+
+<br>[↑ Back to top](#overview)
