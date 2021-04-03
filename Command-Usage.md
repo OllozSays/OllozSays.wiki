@@ -1,6 +1,3 @@
-
-
-# Command Usage
 This page will cover information on using commands, with examples and extra details wherever needed.
 
 Main plugin command: **/ollozsays**
