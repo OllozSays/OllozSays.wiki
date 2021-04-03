@@ -42,6 +42,8 @@ See [Create an arena - Setting up arena - Set the arena blocks](https://github.c
 
 This is a position (the center) in an arena in which tasks will revolve around. For example, the `Attack the enderman holding X` task will spawn an amount of endermen around the center within a specific radius.
 
+Lots of checks depend on the arena center. For example, to check if the player is under the arena, their Y level is compared to the Y level of the arena center.
+
 ## Musical chairs mode
 
 Musical chairs mode refers to the count of elements available in the task. When enabled (in certain tasks), the elements spawned will be less than the player count by 1.
