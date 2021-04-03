@@ -47,14 +47,14 @@ Main plugin command: **/ollozsays**
 **Arguments**:
 - `[arena]`: The arena to join. If not specified, they will be sent to the most filled arena that still accepts players.
 
-<br>[↑ Back to top](#overview)
+[↑ Back to top](#overview)
 
 ----------
 
 
 ### `/ollozsays leave`
 **Permission**: ollozsays.commands.leave<br>
-**Description**: Leave your current arena
+**Description**: Leave your current arena<br>
 <br>[↑ Back to top](#overview)
 
 ----------
@@ -62,7 +62,7 @@ Main plugin command: **/ollozsays**
 
 ### `/ollozsays forcestart`
 **Permission**: ollozsays.commands.forcestart<br>
-**Description**: Bypass the arena countdown and instantly start the arena. *This will not start the arena if, for example, it does not have enough players.*
+**Description**: Bypass the arena countdown and instantly start the arena. *This will not start the arena if, for example, it does not have enough players.*<br>
 <br>[↑ Back to top](#overview)
 
 ----------
